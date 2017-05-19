@@ -7,4 +7,4 @@
 | Switch to NUnit for unit test | N.A. | N.A. |
 | Add continuous integration using tools like travis CI  | N.A. | N.A. |
 | Vanilla release  | N.A. | N.A. |
-| Apply advice switch to injected code  | N.A. | N.A. |
+| Apply advice switch to injected code, enable advice run-time switch on and off  | N.A. | N.A. |
