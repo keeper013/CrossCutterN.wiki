@@ -5,6 +5,6 @@
 | code refine, put existing builder configuration to aspect module, combine advice and concern modules | 20170519 | 20170519 |
 | For NameExpressionAspectBuilder, if match pattern is exact match (no wildcard), ignore settings. | 20170519  | 20170519 |
 | Switch to NUnit for unit test | 20170519 | 20170519 |
-| Add continuous integration using tools like travis CI  | N.A. | N.A. |
-| Vanilla release  | N.A. | N.A. |
+| Add continuous integration using tools like travis CI  | 20170519 | 20170520 |
+| 1.0.0.0 release  | N.A. | N.A. |
 | Apply advice switch to injected code, enable advice run-time switch on and off  | N.A. | N.A. |
