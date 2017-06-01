@@ -5,5 +5,6 @@
 | Switch to NUnit for unit test | 20170519 | 20170519 |
 | Add continuous integration using tools like travis CI  | 20170519 | 20170520 |
 | Apply advice switch to injected code, enable advice run-time switch on and off  | 20170520 | N.A. |
-| Some code refine perhapse  | N.A. | N.A. |
+| Some code refine perhaps  | N.A. | N.A. |
+| Upload nuget package  | N.A. | N.A. |
 | 1.0.0.0 release  | N.A. | N.A. |
