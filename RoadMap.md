@@ -8,4 +8,4 @@
 | Some code refine perhaps  | N.A. | N.A. |
 | upgrade to a higher stable version of Mono.Cecil, if there is one | N.A. | N.A. |
 | Upload nuget package  | N.A. | N.A. |
-| 1.0.0.0 release  | N.A. | N.A. |
+| 0.1.0.0 release  | N.A. | N.A. |
